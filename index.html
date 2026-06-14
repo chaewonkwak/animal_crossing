@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>🍃 동수의 숲 — TCC가 걸려있는 MacOS 섬</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Jua&family=Gowun+Dodum&family=Nanum+Pen+Script&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 떠다니는 잎사귀 -->
+<div class="leaf-field" id="leafField" aria-hidden="true"></div>
+
+<!-- 상단 바 -->
+<header class="topbar" id="topbar">
+  <button class="brand" id="brandHome" title="처음으로">
+    <span class="brand-leaf">🍃</span><span class="brand-text">동수의 숲</span>
+  </button>
+  <nav class="chapter-dots" id="chapterDots" aria-label="장면 이동"></nav>
+  <div class="bell-counter" id="bellCounter" title="모은 깨달음">
+    <span class="bell-icon">🔔</span><span class="bell-num" id="bellNum">0</span>
+  </div>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+</header>
+
+<!-- 게임 화면 -->
+<main class="scene" id="scene">
+  <div class="bg-layer" id="bgLayer"></div>
+  <div class="char-layer" id="charLayer"></div>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- 하단 다이얼로그 박스 -->
+  <div class="dialogue-wrap" id="dialogueWrap">
+    <span class="nameplate" id="namePlate"></span>
+    <div class="dialogue-box">
+      <p class="dialogue-text" id="dialogueText"></p>
+      <span class="next-arrow" id="nextArrow">▼</span>
+    </div>
+  </div>
+</main>
+
+<!-- 하단 라벨 -->
+<footer class="navbar" id="navbar">
+  <span class="nav-hint">화면을 탭하거나 <b>스페이스</b> / <b>→</b> 로 진행 · <b>←</b> 뒤로</span>
+  <span class="nav-label" id="navLabel"></span>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
